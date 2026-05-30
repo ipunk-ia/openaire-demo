@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-forest: #1A2E1A;
+  --color-forest-dark: #0D2010;
+  --color-golden: #D4A017;
+  --color-golden-dark: #C9920A;
+  --color-warm-cream: #F0E8D0;
+  --color-wood: #5C3D1E;
+  --color-obsidian: #0A0D08;
+
+  --font-display: var(--font-syne), sans-serif;
+  --font-sans: var(--font-dm-sans), sans-serif;
+}
+
+@layer utilities {
+  .bg-bokeh {
+    background-image: 
+      radial-gradient(circle at 15% 50%, rgba(212, 160, 23, 0.08), transparent 25%),
+      radial-gradient(circle at 85% 30%, rgba(92, 61, 30, 0.15), transparent 25%),
+      radial-gradient(circle at 50% 80%, rgba(26, 46, 26, 0.4), transparent 40%);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-10px) rotate(5deg);
+  }
+  66% {
+    transform: translateY(5px) rotate(-5deg);
+  }
+}
+.animate-float {
+  animation: float 8s ease-in-out infinite;
+}
+
+@keyframes leaf-fall {
+  0% {
+    transform: translate(0, -10%) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.2;
+  }
+  90% {
+    opacity: 0.2;
+  }
+  100% {
+    transform: translate(100px, 110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+.animate-leaf {
+  animation: leaf-fall linear infinite;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Openaire Resto Bar Market",
+  "description": "A lush, tropical-modern landing page for Openaire Resto Bar Market featuring booking integrations and a Bali-esque atmosphere in Semarang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
